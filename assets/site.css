@@ -377,3 +377,11 @@ body { background: radial-gradient(ellipse at 82% 8%, #122b3e 0, transparent 42%
 
 .demo-step { scroll-margin-top: 14px; }
 .demo-step:focus { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+/* Official wordmark (traced from the brand reference, 2026-12-13). */
+.wordmark { width: 230px; height: auto; }
+@media (max-width: 850px) { .wordmark { width: 190px; } }
+@media (max-width: 480px) { .wordmark { width: 168px; } }
+@media (max-width: 359px) { .wordmark { width: 150px; } }
+.statement-head .wordmark { width: 230px; }
+@media print { .statement-head .wordmark { width: 170px; } }
